@@ -382,7 +382,7 @@ require("lazy").setup({
 
           "json-lsp",
 
-          "taplo",
+          "tombi",
 
           "lua-language-server",
           "stylua",
@@ -582,7 +582,7 @@ require("lazy").setup({
         vim.lsp.enable("prismals")
         vim.lsp.enable("tailwindcss")
         vim.lsp.enable("biome")
-        vim.lsp.enable("taplo")
+        vim.lsp.enable("tombi")
         vim.lsp.config("jsonls", {
           -- lazy-load schemastore when needed
           before_init = function(_, new_config)
