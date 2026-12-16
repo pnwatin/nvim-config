@@ -175,11 +175,11 @@ vim.api.nvim_create_autocmd({ "BufWritePre" }, {
   end,
 })
 
--- highlight on yank
+-- Highlight on yank
 vim.api.nvim_create_autocmd("TextYankPost", {
   group = augroup("highlight_yank"),
   callback = function()
-    (vim.hl or vim.highlight).on_yank()
+    vim.hl.hl_op()
   end,
 })
 
